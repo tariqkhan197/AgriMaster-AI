@@ -1,0 +1,12 @@
+streamlit>=1.50,<2
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+shap>=0.46
+plotly>=5.22
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.4
+fpdf2>=2.7.9
+# Tested with: streamlit 1.68.0, pandas 3.0.5, numpy 2.5.3, scikit-learn 1.10.0, shap 0.54.1,
+# plotly 7.2.0, matplotlib 3.11.2, seaborn 0.13.2, joblib 1.6.0, fpdf2 2.9.0 (Python 3.13)

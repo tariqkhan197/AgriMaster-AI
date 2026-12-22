@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+storage/history.json
+storage/settings.json
+storage/reports_index.json
+storage/reports/*.pdf
